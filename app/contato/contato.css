@@ -1,0 +1,59 @@
+/* Scoped styles for contato.html — wrapper: .p-contato */
+
+.p-contato .contact{padding:80px 0 90px}
+.p-contato .contact-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:56px;align-items:start}
+.p-contato .ci-card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius-lg);padding:36px;box-shadow:var(--shadow-sm)}
+.p-contato .ci-card h2{font-size:1.5rem;margin-bottom:6px}
+.p-contato .ci-card>p{color:var(--muted);margin-bottom:26px}
+.p-contato .contact-rows{display:grid;gap:8px}
+.p-contato .crow{display:flex;align-items:flex-start;gap:16px;padding:14px;border-radius:var(--radius);transition:background .2s}
+.p-contato .crow:hover{background:var(--sand-50)}
+.p-contato .crow .ic{width:48px;height:48px;border-radius:12px;background:var(--acc-tint2);display:grid;place-items:center;font-size:1.3rem;color:var(--acc-700);flex-shrink:0}
+.p-contato .crow b{font-family:var(--font-head);color:var(--ink);display:block;font-size:1.02rem}
+.p-contato .crow span{color:var(--muted);font-size:.92rem;display:block}
+.p-contato .crow.wa .ic{background:rgba(37,211,102,.14);color:var(--wa-dark)}
+.p-contato .ci-socials{display:flex;gap:12px;margin-top:24px;padding-top:24px;border-top:1px solid var(--line)}
+.p-contato .ci-socials a{width:46px;height:46px;border-radius:12px;background:var(--sand-100);display:grid;place-items:center;color:var(--acc-700);font-size:1.25rem;transition:all .2s}
+.p-contato .ci-socials a:hover{background:var(--acc-700);color:#fff;transform:translateY(-3px)}
+.p-contato .form-card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius-lg);padding:38px;box-shadow:var(--shadow)}
+.p-contato .form-card h2{font-size:1.5rem;margin-bottom:4px}
+.p-contato .form-card>p{color:var(--muted);font-size:.96rem;margin-bottom:24px}
+.p-contato .field{margin-bottom:16px}
+.p-contato .field label{display:block;font-family:var(--font-head);font-weight:600;font-size:.88rem;color:var(--ink);margin-bottom:7px}
+.p-contato .field input,
+.p-contato .field select,
+.p-contato .field textarea{width:100%;padding:14px 16px;border:1.5px solid var(--line);border-radius:12px;font-family:var(--font-body);font-size:1rem;color:var(--ink);background:var(--sand-50);transition:border-color .2s,box-shadow .2s,background .2s}
+.p-contato .field input::placeholder,
+.p-contato .field textarea::placeholder{color:#A99A8F}
+.p-contato .field input:focus,
+.p-contato .field select:focus,
+.p-contato .field textarea:focus{outline:none;border-color:var(--acc-500);background:#fff;box-shadow:0 0 0 4px var(--acc-tint)}
+.p-contato .field-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.p-contato .form-card .btn-wa{width:100%;justify-content:center;margin-top:6px}
+.p-contato .form-note{text-align:center;font-size:.82rem;color:var(--muted);margin-top:14px;display:flex;align-items:center;justify-content:center;gap:7px}
+.p-contato .mapwrap{padding:0 0 90px}
+.p-contato .mapfull{border-radius:var(--radius-lg);overflow:hidden;border:1px solid var(--line);height:440px;box-shadow:var(--shadow)}
+.p-contato .mapfull iframe{width:100%;height:100%;border:0;filter:grayscale(.12) contrast(1.03)}
+.p-contato .faq{padding:90px 0;background:var(--sand-50)}
+.p-contato .faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:start}
+.p-contato .faq-aside{position:sticky;top:120px}
+.p-contato .faq-aside h2{font-size:clamp(1.8rem,3.2vw,2.4rem);margin-bottom:14px}
+.p-contato .faq-aside p{color:var(--body);margin-bottom:24px}
+.p-contato .faq-list{display:flex;flex-direction:column;gap:12px}
+.p-contato .qa{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff;transition:box-shadow .3s,border-color .3s}
+.p-contato .qa.open{box-shadow:var(--shadow);border-color:transparent}
+.p-contato .qa-q{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 22px;cursor:pointer;font-family:var(--font-head);font-weight:600;color:var(--ink);font-size:1.04rem}
+.p-contato .qa-q i{font-size:1.3rem;color:var(--acc-600);transition:transform .35s var(--ease);flex-shrink:0}
+.p-contato .qa.open .qa-q i{transform:rotate(45deg)}
+.p-contato .qa-a{max-height:0;overflow:hidden;transition:max-height .4s var(--ease)}
+.p-contato .qa-a div{padding:0 22px 22px;color:var(--body)}
+@media(max-width:980px){
+  .p-contato .contact-grid,
+.p-contato .faq-grid{grid-template-columns:1fr;gap:36px}
+  .p-contato .faq-aside{position:static}
+}
+@media(max-width:600px){
+  .p-contato .field-row{grid-template-columns:1fr}
+  .p-contato .ci-card,
+.p-contato .form-card{padding:26px}
+}
