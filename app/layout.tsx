@@ -1,5 +1,9 @@
 import type { Metadata } from 'next';
+import { Sora, Manrope } from 'next/font/google';
 import './globals.css';
+// Ícones Phosphor auto-hospedados (antes vinham do CDN unpkg).
+import '@phosphor-icons/web/regular';
+import '@phosphor-icons/web/fill';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import FloatingWhatsApp from '@/components/FloatingWhatsApp';
@@ -9,6 +13,21 @@ import ClickTracker from '@/components/ClickTracker';
 import JsonLd from '@/components/JsonLd';
 import { SITE } from '@/lib/site';
 import { webSiteJsonLd } from '@/lib/seo';
+
+// Fontes auto-hospedadas via next/font (antes vinham do Google Fonts CDN).
+// Expostas como variáveis CSS consumidas por --font-head / --font-body.
+const sora = Sora({
+  subsets: ['latin'],
+  weight: ['400', '500', '600', '700', '800'],
+  variable: '--font-sora',
+  display: 'swap',
+});
+const manrope = Manrope({
+  subsets: ['latin'],
+  weight: ['400', '500', '600', '700', '800'],
+  variable: '--font-manrope',
+  display: 'swap',
+});
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
@@ -68,23 +87,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="pt-BR">
-      <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
-        <link
-          href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&family=Archivo:wght@400;500;600;700;800&family=Oswald:wght@400;500;600;700&family=Work+Sans:wght@400;500;600;700&display=swap"
-          rel="stylesheet"
-        />
-        <link
-          rel="stylesheet"
-          href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css"
-        />
-        <link
-          rel="stylesheet"
-          href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/fill/style.css"
-        />
-      </head>
+    <html lang="pt-BR" className={`${sora.variable} ${manrope.variable}`}>
       <body>
         <JsonLd data={webSiteJsonLd()} />
         <Header />

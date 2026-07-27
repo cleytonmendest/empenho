@@ -79,6 +79,7 @@ depois do deploy.
 
 ## Notas
 
-- Ícones via [Phosphor Icons](https://phosphoricons.com) (CDN) e fontes via
-  Google Fonts — ambos carregados no `app/layout.tsx`.
+- Ícones via [Phosphor Icons](https://phosphoricons.com) (pacote `@phosphor-icons/web`,
+  auto-hospedado) e fontes Sora/Manrope via `next/font/google` (auto-hospedadas) —
+  ambos importados em `app/layout.tsx`. Sem dependência de CDN externo em runtime.
 - Sem backend: o formulário de orçamento monta a mensagem e abre o WhatsApp.

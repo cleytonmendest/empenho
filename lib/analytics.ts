@@ -45,51 +45,16 @@ export function trackPageView(path: string, title?: string): void {
 }
 
 /* ----------------------- helpers de conversão ----------------------- */
-
-export type WaLocation =
-  | 'fab'
-  | 'header'
-  | 'header_drawer'
-  | 'footer'
-  | 'hero'
-  | 'cta_band'
-  | 'sidebar'
-  | 'contato'
-  | 'produtos'
-  | 'quem_somos'
-  | string;
-
-/** Clique em qualquer CTA de WhatsApp. */
-export function trackWhatsApp(location: WaLocation, messageType = 'orcamento'): void {
-  track('whatsapp_click', { location, message_type: messageType });
-}
-
-/** Clique no "Consultar preço" de um produto específico. */
-export function trackProductWhatsApp(productName: string, category: string): void {
-  track('product_whatsapp_click', { product_name: productName, category });
-}
+/* Cliques em links (WhatsApp, tel:, mailto:, redes, "Consultar preço")
+   são capturados globalmente pelo ClickTracker — não precisam de helper.
+   Os helpers abaixo cobrem interações que NÃO são cliques em <a>. */
 
 /** Envio do formulário de orçamento (lead). */
 export function trackLead(formLocation: string, subject?: string): void {
   track('generate_lead', { form_location: formLocation, subject });
 }
 
-/** Clique em um número de telefone (tel:). */
-export function trackPhone(phone: string): void {
-  track('phone_click', { phone_number: phone });
-}
-
-/** Clique em e-mail (mailto:). */
-export function trackEmail(email: string): void {
-  track('email_click', { email });
-}
-
 /* ----------------------- helpers de engajamento --------------------- */
-
-/** CTA genérico que não é WhatsApp (ex.: "Ver produtos"). */
-export function trackCta(text: string, location: string): void {
-  track('cta_click', { cta_text: text, location });
-}
 
 /** Seleção de categoria (cards na home / chips em Produtos). */
 export function trackCategory(category: string, source: string): void {
