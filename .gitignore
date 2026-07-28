@@ -3,6 +3,10 @@
 /.pnp
 .pnp.js
 
+# projeto usa pnpm — evita lockfile de outro gerenciador
+package-lock.json
+yarn.lock
+
 # next.js
 /.next/
 /out/
