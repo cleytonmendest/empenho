@@ -75,11 +75,11 @@ export default function ContatoPage() {
                 rel="noopener noreferrer"
               >
                 <span className="ic"><i className="ph-fill ph-map-pin" /></span>
-                <span><b>Estrada dos Bandeirantes, 11.215</b><span>Vargem Pequena — Rio de Janeiro, RJ</span></span>
+                <span><b>Estrada dos Bandeirantes, 11.219</b><span>Vargem Pequena — Rio de Janeiro, RJ</span></span>
               </a>
               <div className="crow">
                 <span className="ic"><i className="ph-fill ph-clock" /></span>
-                <span><b>Seg a Sex 7h–18h · Sáb 7h–13h</b><span>Horário de funcionamento*</span></span>
+                <span><b>Seg a Sex 7h–18h · Sáb e feriados 7h–14h</b><span>Horário de funcionamento</span></span>
               </div>
             </div>
             <div className="ci-socials">

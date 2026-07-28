@@ -70,9 +70,8 @@ depois do deploy.
 
 ## Pontos a confirmar com a loja
 
-- Horário de funcionamento (assumido Seg–Sex 7h–18h, Sáb 7h–13h — marcado com `*`).
-- Coordenadas e **CEP** exatos (`geo` e `postalCode` em `lib/site.ts` são
-  aproximados — afetam o LocalBusiness JSON-LD e a busca local).
+- Coordenadas exatas (`geo` em `lib/site.ts` ainda é aproximado — afeta o
+  LocalBusiness JSON-LD e a busca local; o CEP e o horário já estão confirmados).
 - Domínio de produção (`SITE.url`) — confirme antes de gerar sitemap/canonical.
 - Logo oficial (o atual é uma marca de "tijolinhos" como placeholder).
 - Fotos reais da loja e dos produtos.

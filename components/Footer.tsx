@@ -53,13 +53,13 @@ export default function Footer() {
               WhatsApp {SITE.waDisplay}
             </a>
             <a href="tel:+552133871132">{SITE.phone1}</a>
-            <span className="fl">Estr. dos Bandeirantes, 11.215</span>
+            <span className="fl">Estr. dos Bandeirantes, 11.219</span>
             <span className="fl">Vargem Pequena — RJ</span>
           </div>
         </div>
         <div className="foot-bottom">
           <span>© {year} Empenho Materiais de Construção. Todos os direitos reservados.</span>
-          <span>Seg–Sex 7h–18h · Sáb 7h–13h</span>
+          <span>Seg–Sex 7h–18h · Sáb e feriados 7h–14h</span>
         </div>
       </div>
     </footer>

@@ -261,7 +261,7 @@ export default function HomePage() {
             <div className="contact-rows">
               <div className="crow">
                 <span className="ic"><i className="ph-fill ph-map-pin" /></span>
-                <div><b>Estrada dos Bandeirantes, 11.215</b><span>Vargem Pequena — Rio de Janeiro, RJ</span></div>
+                <div><b>Estrada dos Bandeirantes, 11.219</b><span>Vargem Pequena — Rio de Janeiro, RJ</span></div>
               </div>
               <div className="crow">
                 <span className="ic"><i className="ph-fill ph-phone" /></span>
@@ -269,7 +269,7 @@ export default function HomePage() {
               </div>
               <div className="crow">
                 <span className="ic"><i className="ph-fill ph-clock" /></span>
-                <div><b>Seg a Sex 7h–18h · Sáb 7h–13h</b><span>Horário da loja*</span></div>
+                <div><b>Seg a Sex 7h–18h · Sáb e feriados 7h–14h</b><span>Horário da loja</span></div>
               </div>
             </div>
             <Link href="/contato" className="btn btn-primary">

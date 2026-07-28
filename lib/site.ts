@@ -16,12 +16,12 @@ export const SITE = {
   phone2Tel: '+552124426796',
   email: 'empenhoconstrucao@hotmail.com',
 
-  address: 'Estrada dos Bandeirantes, 11.215 — Vargem Pequena, Rio de Janeiro – RJ',
+  address: 'Estrada dos Bandeirantes, 11.219 — Vargem Pequena, Rio de Janeiro – RJ',
   // Componentes do endereço para schema.org/PostalAddress.
-  street: 'Estrada dos Bandeirantes, 11.215',
+  street: 'Estrada dos Bandeirantes, 11.219',
   locality: 'Vargem Pequena',
   region: 'RJ',
-  postalCode: '22783-115', // * confirmar com a loja
+  postalCode: '22783-116',
   country: 'BR',
   geo: { lat: -22.975, lng: -43.495 }, // * coordenadas aproximadas
 

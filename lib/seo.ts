@@ -18,7 +18,9 @@ const postalAddress = {
   addressCountry: SITE.country,
 };
 
-/** Horário de funcionamento (Seg–Sex 7h–18h, Sáb 7h–13h). */
+/** Horário de funcionamento (Seg–Sex 7h–18h, Sáb 7h–14h).
+   Feriados (também 7h–14h) não têm dayOfWeek padrão em schema.org, então
+   ficam só no texto exibido, não nos dados estruturados. */
 const openingHours = [
   {
     '@type': 'OpeningHoursSpecification',
@@ -30,7 +32,7 @@ const openingHours = [
     '@type': 'OpeningHoursSpecification',
     dayOfWeek: 'Saturday',
     opens: '07:00',
-    closes: '13:00',
+    closes: '14:00',
   },
 ];
 

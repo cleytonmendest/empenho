@@ -20,7 +20,7 @@ export const FAQ: QA[] = [
   },
   {
     q: 'Posso retirar na loja?',
-    a: 'Claro. Você compra pelo WhatsApp ou no balcão e retira aqui mesmo, na Estrada dos Bandeirantes, 11.215, em Vargem Pequena. E aproveite para tomar um cafezinho com a gente.',
+    a: 'Claro. Você compra pelo WhatsApp ou no balcão e retira aqui mesmo, na Estrada dos Bandeirantes, 11.219, em Vargem Pequena. E aproveite para tomar um cafezinho com a gente.',
   },
   {
     q: 'Vocês têm o produto que eu preciso?',
