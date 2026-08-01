@@ -74,7 +74,9 @@ depois do deploy.
   LocalBusiness JSON-LD e a busca local; o CEP e o horário já estão confirmados).
 - Domínio de produção (`SITE.url`) — confirme antes de gerar sitemap/canonical.
 - Logo oficial (o atual é uma marca de "tijolinhos" como placeholder).
-- Fotos reais da loja e dos produtos.
+- Fotos: o hero usa `public/hero-loja.jpg` (fachada real, recortada acima do
+  carro estacionado — versão provisória). Substituir por foto tratada quando
+  houver. Faltam ainda fotos de interior/produtos para os blocos `<ImageSlot>`.
 
 ## Notas
 

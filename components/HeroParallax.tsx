@@ -56,7 +56,9 @@ export default function HeroParallax({
           fill
           priority
           sizes="100vw"
-          style={{ objectFit: 'cover' }}
+          // Ancora o enquadramento mais alto: prioriza a placa (topo da foto)
+          // e empurra o carro estacionado (base) para fora do corte do hero.
+          style={{ objectFit: 'cover', objectPosition: 'center 28%' }}
           onLoad={() => setLoaded(true)}
           onError={() => setLoaded(false)}
           className={loaded ? 'is-loaded' : undefined}
