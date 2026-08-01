@@ -1,6 +1,5 @@
 import Link from 'next/link';
 import ImageSlot from '@/components/ImageSlot';
-import HeroParallax from '@/components/HeroParallax';
 import JsonLd from '@/components/JsonLd';
 import { waLink, WA_DEFAULT } from '@/lib/site';
 import { localBusinessJsonLd } from '@/lib/seo';
@@ -45,7 +44,6 @@ export default function HomePage() {
 
       {/* ============ HERO ============ */}
       <section className="hero">
-        <HeroParallax />
         <div className="hero-overlay" aria-hidden="true" />
         <div className="wrap hero-inner">
           <div className="hero-copy reveal">
